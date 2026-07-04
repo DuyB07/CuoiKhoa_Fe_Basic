@@ -1,0 +1,203 @@
+:root {
+    --background-color: #fff;
+    --second-background-color: black;
+    --third-background-color: rgb(223, 223, 223);
+    --fourth-background-color: rgb(241, 241, 241);
+    --text-color-1: black;
+    --text-color-2: #fff;
+    --text-color-3: gray;
+    --font-size-1: 14px;
+}
+
+* {
+    font-family: "TikTok Sans", sans-serif;
+    font-optical-sizing: auto;
+    /* font-weight: <weight>; */
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100;
+    padding: 0;
+    margin: 0;
+}
+
+.capcut-logo {
+    width: 100px;
+    height: auto;
+}
+
+.menu-bg {
+    position: relative;
+    background-color: var(--background-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+}
+
+.menu-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-content-option-container {
+    max-width: 450px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+.menu-content > nav > ul {
+    display: flex;
+    flex-wrap: nowrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-content-option-items {
+    padding: 0 15px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.menu-content-action {
+    margin: 0 25px;
+}
+
+.menu-content-action-items {
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+#language-menu-btn {
+    background-color: var(--background-color);
+    border: none;
+    font-size: var(--font-size-1);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#try-online-btn {
+    background-color: var(--second-background-color);
+    border: 1px solid var(--second-background-color);
+    border-radius: 10px;
+    padding: 8px 16px;
+    color: var(--text-color-2);
+    font-weight: 500;
+    text-align: center;
+}
+
+#download-btn {
+    background-color: var(--third-background-color);
+    border: 1px solid var(--third-background-color);
+    border-radius: 10px;
+    padding: 8px 16px;
+    color: var(--text-color-1);
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+}
+
+.menu-content-option-inner-bg {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vw;
+    padding: 35px 0;
+}
+
+.menu-content-option-inner-container {
+    max-width: 1000px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    justify-self: center;
+}
+
+.menu-content-option-inner-list {
+    display: flex;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
+.menu-content-option-inner-list-items {
+    max-width: 176px;
+    margin-right: 20px;
+    background-color: var(--fourth-background-color);
+    border-radius: 10px;
+}
+
+.menu-content-option-inner-list-card {
+    color: var(--text-color-1);
+    text-decoration: none;
+}
+
+.menu-content-option-inner-list-card-img {
+    width: 176px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.menu-content-option-inner-list-card-title {
+    font-size: var(--font-size-1);
+    margin: 12px 12px 0 12px;
+}
+
+.menu-content-option-inner-list-card-subtitle {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: calc(var(--font-size-1) - 2px);
+    color: var(--text-color-3);
+    margin: 0 12px 12px 12px;
+}
+
+.menu-content-option-inner-list ul {
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+    list-style: none;
+}
+
+.menu-content-option-inner-list-title {
+    color: var(--text-color-3);
+    font-size: var(--font-size-1);
+    margin-bottom: 6px;
+}
+
+.menu-content-option-inner-list ul li {
+    padding: 6px 0;
+}
+
+.menu-content-option-inner-listitems a {
+    text-decoration: none;
+    color: var(--text-color-1);
+    font-size: var(--font-size-1);
+}
+
+.menu-content-option-inner-list-learnmore {
+    margin-top: 6px;
+}
+
+.menu-content-option-inner-list-learnmore a {
+    text-decoration: underline;
+    color: var(--text-color-1);
+    font-size: var(--font-size-1);
+}
+#id1 {
+    visibility: hidden;
+}
+
+#id2 {
+    visibility: hidden;
+}
+
+#id3 {
+    visibility: hidden;
+}
+
+#id4 {
+    visibility: hidden;
+}
+
+#id5 {
+    visibility: hidden;
+}
