@@ -3,10 +3,16 @@
     --second-background-color: black;
     --third-background-color: rgb(223, 223, 223);
     --fourth-background-color: rgb(241, 241, 241);
+    --fifth-background-color: linear-gradient(90deg,rgba(1, 224, 248, 1) 0%, rgba(2, 224, 248, 1) 50%);
+    --sixth-background-color: #edf1ff;
     --text-color-1: black;
     --text-color-2: #fff;
     --text-color-3: gray;
     --font-size-1: 14px;
+    --font-size-2: 64px;
+    --font-size-3: 18px;
+    --font-size-4: 26px;
+    --font-size-5: 40px;
 }
 
 * {
@@ -76,23 +82,23 @@
     cursor: pointer;
 }
 
-#try-online-btn {
+.try-online-btn {
     background-color: var(--second-background-color);
-    border: 1px solid var(--second-background-color);
     border-radius: 10px;
     padding: 8px 16px;
     color: var(--text-color-2);
     font-weight: 500;
+    font-size: var(--font-size-1);
     text-align: center;
 }
 
-#download-btn {
+.download-btn {
     background-color: var(--third-background-color);
-    border: 1px solid var(--third-background-color);
     border-radius: 10px;
     padding: 8px 16px;
     color: var(--text-color-1);
-    font-weight: 600;
+    font-weight: 500;
+    font-size: var(--font-size-1);
     text-decoration: none;
     text-align: center;
 }
@@ -183,21 +189,120 @@
     font-size: var(--font-size-1);
 }
 #id1 {
-    visibility: hidden;
+    display: none;
 }
 
 #id2 {
-    visibility: hidden;
+    display: none;
 }
 
 #id3 {
-    visibility: hidden;
+    display: none;
 }
 
 #id4 {
-    visibility: hidden;
+    display: none;
 }
 
 #id5 {
-    visibility: hidden;
+    display: none;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 150px;
+}
+
+.hero-title {
+    font-size: var(--font-size-2);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: var(--font-size-1);
+    margin: 0 250px 36px;
+}
+
+.hero-action {
+    margin-bottom: 36px;
+}
+
+#hero-try-btn {
+    background: var(--fifth-background-color);
+    color: var(--text-color-1);
+    font-size: var(--font-size-3);
+    padding: 14px 28px;
+    margin: 0 12px 0;
+}
+
+#hero-download-btn {
+    font-size: var(--font-size-3);
+    padding: 14px 28px;
+    margin: 0 12px 0;
+}
+
+.hero-note {
+    color: var(--text-color-3);
+}
+
+.feature-section {
+    text-align: center;
+}
+
+.main-feature {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin: 0 100px 36px 100px;
+    padding: 0 36px;
+}
+
+.feature-title {
+    text-align: right;
+    font-size: var(--font-size-5);
+}
+
+.video-container {
+    list-style: none;
+    padding: 16px;
+    background-color: var(--sixth-background-color);
+    border-radius: 10px;
+    margin: 0 36px;
+}
+
+.video-container a {
+    text-decoration: none;
+}
+
+.video {
+    display: inline-block;
+    width: 100%;
+}
+
+.video-description-container {
+    padding: 16px 50px 0;
+}
+
+.video-description {
+    display: inline-block;
+    color: var(--text-color-3);
+    text-align: center;
+}
+
+.video-title-list {
+    text-align: left;
+}
+
+.video-title-container {
+    list-style: none;
+    font-size: var(--font-size-4);
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.logo-feature img {
+    margin: 0 36px;
+    width: 80px;
 }
