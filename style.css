@@ -247,6 +247,7 @@
 
 .feature-section {
     text-align: center;
+    margin: 100px 0;
 }
 
 .main-feature {
@@ -305,4 +306,40 @@
 .logo-feature img {
     margin: 0 36px;
     width: 80px;
+}
+
+.test {
+    filter: grayscale(100%);
+}
+
+.ai-tools-context {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100px;
+}
+
+.ai-tools-context-main {
+    display: inline-block;
+    width: 350px;
+}
+
+.ai-tools-context-main-header {
+    display: inline-block;
+}
+
+.ai-tools-context-main-description {
+    display: inline-block;
+}
+
+.list-container {
+    margin: 100px;
+    padding: 36px;
+    list-style: none;
+    border-radius: 20px;
+    background-color: var(--sixth-background-color);
+}
+
+.list-option {
+    list-style: none;
 }
